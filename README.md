@@ -47,7 +47,18 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-**AI / LLM:** Gemini & OpenAI APIs · RAG (pgvector, hybrid search) · LangGraph · structured outputs · prompt-injection guardrails · LLM evals · MCP servers · LiteLLM
+**AI / LLM**
+
+![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
+![RAG · pgvector](https://img.shields.io/badge/RAG_·_pgvector-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Hybrid search](https://img.shields.io/badge/Hybrid_search-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Structured outputs](https://img.shields.io/badge/Structured_outputs-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![Prompt-injection guardrails](https://img.shields.io/badge/Prompt--injection_guardrails-B22222?style=flat-square)
+![LLM evals](https://img.shields.io/badge/LLM_evals-2E8B57?style=flat-square)
+![MCP servers](https://img.shields.io/badge/MCP_servers-000000?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-FF6F00?style=flat-square)
 
 ## 📊 GitHub stats
 
