@@ -12,7 +12,7 @@
 
 ## About me
 
-- 🧑‍💻 Software Engineer at [GUVI Geek Networks](https://www.linkedin.com/company/guviofficial/)
+- 🧑‍💻 Software Engineer at [HCL GUVI](https://www.linkedin.com/company/guviofficial/)
 - 🤖 I build production-minded LLM apps: retrieval pipelines, structured outputs, guardrails and evals, not just demos
 - 📱 Ship end to end: Next.js / React web apps, React Native mobile apps, Python & Node backends, Docker, Cloudflare
 - 🎓 B.E. Computer Science, Kongu Engineering College
