@@ -4,6 +4,7 @@
 
 **Full-stack & AI engineer** · Next.js · React / React Native · Python · LLM apps (RAG, agents, evals)
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=githubpages&logoColor=white)](https://gandhamathanv.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gandhamathan-v-1365a7205)
 [![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/19462320/gandhamathan-vetrivel)
 
@@ -24,6 +25,7 @@
 | [**ClassyMail**](https://github.com/gandhamathanv/classymail) | AI Gmail inbox organizer: Gemini classification, deadline & meeting extraction, kanban board, daily digests, MCP tools | Next.js 16 · Prisma · Gmail API (push) · Gemini · MCP |
 | [**FormPilot**](https://github.com/gandhamathanv/formpilot) | Browser extension that fills any web form from your own facts table, answers only from your data, learns from corrections, local-first | WXT · TypeScript · MV3 · Dexie · LLM |
 | [**Fluently**](https://github.com/gandhamathanv/Fluently) | Speech-to-speech English practice: 20-minute AI voice rooms streaming STT → LLM → TTS sentence by sentence, with fluency reports | FastAPI · React · MongoDB · Gemini · Whisper |
+| [**TriageBot**](https://github.com/gandhamathanv/triagebot) | AI support-ticket triage agent: multilingual replies, human handoff or spam close, with structured output, a prompt-injection red-team and an eval harness | Python · Gemini · uv · pytest |
 | [**Resume Tailor**](https://github.com/gandhamathanv/resume-tailor) | Tailors structured profile data to a role brief with an LLM fallback chain and compiles a one-page LaTeX PDF | Next.js · Gemini · TeX Live · Docker · MCP |
 
 ## 🛠️ Tech I use
